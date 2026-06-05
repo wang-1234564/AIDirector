@@ -6,7 +6,7 @@ spring:
     name: novel-screenplay-backend
 
 deepseek:
-  api-key: ${DEEPSEEK_API_KEY:sk-c34c1528491549d482b89300b3a3db98}
+  api-key: ${DEEPSEEK_API_KEY:your-key}
   base-url: ${DEEPSEEK_BASE_URL:https://api.deepseek.com}
   model: ${DEEPSEEK_MODEL:deepseek-v4-pro}
   fast-model: ${DEEPSEEK_FAST_MODEL:deepseek-v4-flash}
